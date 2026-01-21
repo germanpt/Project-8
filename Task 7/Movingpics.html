@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Moving Pics</title>
+
+    <style>
+      #container {
+        width: 500px;
+        height: 500px;
+        border: 2px solid red;
+        position: relative;
+        margin: 20px auto;
+      }
+
+      img {
+        position: absolute;
+        width: 50px;
+      }
+
+      #icon1img {
+        left: 0;
+        top: 0;
+      }
+
+      #icon2img {
+        right: 0;
+        top: 0;
+      }
+
+      #topimg {
+        left: 225px;
+        top: 450px;
+      }
+
+      .info {
+        text-align: center;
+        margin-top: 10px;
+        font-family: Arial;
+        font-size: 14px;
+      }
+
+      input {
+        margin: 5px;
+      }
+    </style>
+  </head>
+
+  <body align="center">
+    <div id="container">
+      <img src="icon1.gif" id="icon1img" />
+      <img src="icon2.gif" id="icon2img" />
+      <img src="TOP.JPG" id="topimg" />
+    </div>
+
+    <div class="info" id="icon1"></div>
+    <div class="info" id="icon2"></div>
+
+    <input type="button" id="strt" value="start" />
+    <input type="button" id="reset" value="reset" />
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function onlyTwoParams(a, b) {
+        if (arguments.length !== 2) {
+          throw new Error("Function accepts exactly 2 parameters only");
+        }
+
+        return a + b;
+      }
+
+      console.log(onlyTwoParams(1, 2));
+
+      ///////////////////////////////////////////////////////
+
+      function addNumbers() {
+        if (arguments.length === 0) {
+          throw new Error("You must pass at least one number");
+        }
+
+        let sum = 0;
+
+        for (let i = 0; i < arguments.length; i++) {
+          if (typeof arguments[i] !== "number") {
+            throw new Error("All parameters must be numbers only");
+          }
+
+          sum += arguments[i];
+        }
+
+        return sum;
+      }
+      console.log(addNumbers(1, 2, 3, 4, 5));
+    </script>
+  </body>
+</html>
